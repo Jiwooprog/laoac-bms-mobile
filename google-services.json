@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58775607023",
+    "project_id": "laoac-bms",
+    "storage_bucket": "laoac-bms.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58775607023:android:60410eaedd8023f4112d1a",
+        "android_client_info": {
+          "package_name": "com.laoac.bms"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDErJjp9THVgb65K4IQQ4Y6jGyj8-1eT7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
